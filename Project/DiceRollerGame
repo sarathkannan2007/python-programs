@@ -1,0 +1,12 @@
+import random
+while True:
+    choice = input("Roll the Dice ? (y/n) : ")
+    if(choice == 'Y' or choice == 'y'):
+        a = random.randint(0,6)
+        b = random.randint(0,6)
+        print("( ", a ," , ", b , " )")
+    elif(choice == 'N' or choice == 'n'):
+        continue
+    else:
+        print("Invalid input")
+        
